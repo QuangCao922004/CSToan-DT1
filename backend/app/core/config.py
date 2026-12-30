@@ -3,7 +3,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    app_name: str = "FastAPI Backend"
+    app_name: str = "SVD Image Compression & Denoising API"
     app_env: str = "development"
     debug: bool = True
     api_v1_prefix: str = "/api/v1"
